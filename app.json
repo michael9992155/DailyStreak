@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "DailyStreak",
+    "slug": "DailyStreak",
+    "version": "1.0.0",
+    "icon": "./assets/images/appLogo.png",
+    "orientation": "portrait",
+    "scheme": "dailystreak",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.michael2155.DailyStreak",
+      "versionCode": 1,
+      "icon": "./assets/images/appLogo.png",
+      "adaptiveIcon": {
+        "backgroundColor": "#424443"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "static"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/appLogo.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#424443"
+        }
+      ]
+    ],
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "16a476b8-1925-4fee-8ce0-d3443df8f3d4"
+      }
+    }
+  }
+}
